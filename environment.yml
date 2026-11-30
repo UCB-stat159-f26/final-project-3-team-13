@@ -1,0 +1,30 @@
+name: finalproject-team13
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - make
+  - quarto
+  - jupyterlab
+  - nbconvert
+  - nbformat
+  - ipykernel
+  - pyyaml
+
+# create the environment:  conda env create -f environment.yml
+
+# register the env kernel so it appears in JupyterLab:  conda run -n finalproject-team13 python -m ipykernel install --user --name finalproject-team13 --display-name "Python (finalproject-team13)"
+
+# activate the env:  
+#  first time initializing Conda (if needed):
+#        conda init bash
+#        source ~/.bashrc
+#  activate env:
+#        conda activate finalproject-team13
+
+# use in JupyterLab with a .ipynb notebook:
+#  select "Python (finalproject-team13)" from the kernel menu in top-right corner
