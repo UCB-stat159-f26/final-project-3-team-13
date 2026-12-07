@@ -1,0 +1,33 @@
+TrafficViolationType,PerceivedEthnicity,searched,eligible,rate_pct,sparse_cell,zero_search_cell
+All Berkeley vehicle stops,Asian,4,741,0.5398110661268556,False,False
+All Berkeley vehicle stops,Black/African American,84,1719,4.886561954624782,False,False
+All Berkeley vehicle stops,Hispanic/Latine(x),32,1588,2.0151133501259446,False,False
+All Berkeley vehicle stops,Middle Eastern or South Asian,5,727,0.687757909215956,False,False
+All Berkeley vehicle stops,Multiracial,3,110,2.727272727272727,False,False
+All Berkeley vehicle stops,Native American,0,3,0.0,True,True
+All Berkeley vehicle stops,Pacific Islander,3,34,8.823529411764707,False,False
+All Berkeley vehicle stops,White,38,2308,1.6464471403812826,False,False
+Moving violation,Asian,3,635,0.47244094488188976,False,False
+Moving violation,Black/African American,20,1003,1.9940179461615155,False,False
+Moving violation,Hispanic/Latine(x),6,1185,0.5063291139240507,False,False
+Moving violation,Middle Eastern or South Asian,3,610,0.4918032786885246,False,False
+Moving violation,Multiracial,1,93,1.075268817204301,False,False
+Moving violation,Native American,0,2,0.0,True,True
+Moving violation,Pacific Islander,1,28,3.5714285714285716,True,False
+Moving violation,White,9,1874,0.48025613660619,False,False
+Equipment violation,Asian,0,68,0.0,False,True
+Equipment violation,Black/African American,18,444,4.054054054054054,False,False
+Equipment violation,Hispanic/Latine(x),6,261,2.2988505747126435,False,False
+Equipment violation,Middle Eastern or South Asian,1,80,1.25,False,False
+Equipment violation,Multiracial,1,10,10.0,True,False
+Equipment violation,Native American,0,0,,False,False
+Equipment violation,Pacific Islander,0,3,0.0,True,True
+Equipment violation,White,7,249,2.8112449799196786,False,False
+Non-moving violation including registration,Asian,0,23,0.0,True,True
+Non-moving violation including registration,Black/African American,7,134,5.223880597014926,False,False
+Non-moving violation including registration,Hispanic/Latine(x),0,77,0.0,False,True
+Non-moving violation including registration,Middle Eastern or South Asian,0,25,0.0,True,True
+Non-moving violation including registration,Multiracial,0,3,0.0,True,True
+Non-moving violation including registration,Native American,0,0,,False,False
+Non-moving violation including registration,Pacific Islander,0,0,,False,False
+Non-moving violation including registration,White,0,96,0.0,False,True
