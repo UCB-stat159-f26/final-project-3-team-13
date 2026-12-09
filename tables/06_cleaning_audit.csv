@@ -1,0 +1,6 @@
+Check,Count
+Source rows,351184
+Distinct incident rows,351184
+Eligible Berkeley incidents,350985
+Missing ZIP,1084
+Missing timestamp,62
