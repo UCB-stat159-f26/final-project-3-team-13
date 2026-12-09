@@ -1,0 +1,13 @@
+PerceivedPersonUnhoused,outcome,count,eligible,rate_pct,sparse_cell
+N,Arrest,33,213,15.492957746478874,False
+N,Citation,17,213,7.981220657276995,False
+N,NoAction,35,213,16.431924882629108,False
+N,PsychiatricHold,90,213,42.25352112676056,False
+N,Transport,5,213,2.347417840375587,False
+N,Warning,35,213,16.431924882629108,False
+Y,Arrest,28,286,9.79020979020979,False
+Y,Citation,15,286,5.244755244755245,False
+Y,NoAction,46,286,16.083916083916083,False
+Y,PsychiatricHold,116,286,40.55944055944056,False
+Y,Transport,16,286,5.594405594405594,False
+Y,Warning,63,286,22.027972027972027,False

@@ -1,0 +1,105 @@
+call_type,total_calls,weeks_with_calls,weeks_compared,spearman_rho,sparse,status
+CFS 459A - Auto Burglary,348,114,123,0.3064238452027221,False,Available
+CFS 487 - Grand Theft,247,107,123,0.2863084800771474,False,Available
+CFS GUN - Person with Gun,110,67,123,0.22981490510759067,False,Available
+CFS SUSVEH - Susp. Vehicle,308,112,123,0.2067157999180702,False,Available
+CFS DRUGS - Drugs Inv.,83,61,123,0.19898116575134328,False,Available
+CFS RECOVR - Recovered Stolen,25,22,123,0.17949596490526956,False,Available
+CFS 601 - Runaway,11,10,123,0.14786139986675925,True,Sparse: fewer than 20 weeks with calls
+CFS 601I - Incorrigible,21,21,123,0.14325132962355153,False,Available
+CFS 484C - Theft In-Custody,8,7,123,0.1400402239338013,True,Sparse: fewer than 20 weeks with calls
+CFS CM - City Manager Report,2,2,123,0.1396444162252951,True,Sparse: fewer than 20 weeks with calls
+CFS 10852 - Vehicle Damage,137,82,123,0.13608988392594568,False,Available
+CFS SUSPER - Susp. Person,1434,123,123,0.1359972349983743,False,Available
+CFS DBF - Dead Body,157,86,123,0.1318760904024692,False,Available
+CFS 1053 - Person Down,204,91,123,0.13044458490637015,False,Available
+CFS 647AB - Prostitution,1,1,123,0.11877186341992746,True,Sparse: fewer than 20 weeks with calls
+CFS 459 - Burglary,263,111,123,0.11335322239426684,False,Available
+CFS 1198 - Code 1 Assist,3,2,123,0.10221964035532316,True,Sparse: fewer than 20 weeks with calls
+CFS LDRPT - Loud Report,228,98,123,0.09697065258323036,False,Available
+CFS 1070 - Prowler,21,17,123,0.0961193995512792,True,Sparse: fewer than 20 weeks with calls
+CFS 314 - Indecent Exposure,104,69,123,0.09440448203963893,False,Available
+CFS 246 - Shots at Dwelling,2,2,123,0.08977141043054684,True,Sparse: fewer than 20 weeks with calls
+CFS 415 - Disturbance,6292,123,123,0.0881524950532522,False,Available
+CFS WARARR - Warrant Arrest,2,2,123,0.08523750081284247,True,Sparse: fewer than 20 weeks with calls
+CFS 10851 - Stolen Vehicle,293,105,123,0.08093341448232745,False,Available
+CFS 1091E - Dog Bite,36,33,123,0.08050111843403554,False,Available
+CFS 1062B - Civil Standby,44,40,123,0.08000440960291255,False,Available
+CFS 261 - Rape,8,7,123,0.07720460237961804,True,Sparse: fewer than 20 weeks with calls
+CFS 1180 - Major Injuries,1,1,123,0.0727956582251168,True,Sparse: fewer than 20 weeks with calls
+CFS 1183 - Unknown Injuries,359,119,123,0.0721071567739138,False,Available
+CFS FALL - Fall on City Prop.,234,108,123,0.06911649440873753,False,Available
+CFS 451 - Arson,72,52,123,0.06880890435384278,False,Available
+CFS 530 5 - Identity Theft,3,3,123,0.06839858446890273,True,Sparse: fewer than 20 weeks with calls
+CFS 211 - Robbery,145,90,123,0.06732172427428179,False,Available
+CFS 23110 - Throw at Vehicle,46,36,123,0.06271203482331757,False,Available
+CFS 597 - Cruelty to Animals,29,21,123,0.06084489877962577,False,Available
+CFS DEMO - Demonstration,2,2,123,0.059847606953697875,True,Sparse: fewer than 20 weeks with calls
+CFS TROV - Rest. Order Vio,87,61,123,0.05850899245081797,False,Available
+CFS 417 - Brandishing Weapon,254,107,123,0.057585868368023006,False,Available
+CFS 1182 - Non Injury,362,118,123,0.05629449565038715,False,Available
+CFS 415E - Noise Disturbance,278,108,123,0.05575942915907002,False,Available
+CFS 207 - Kidnapping,2,2,123,0.05531369733599353,True,Sparse: fewer than 20 weeks with calls
+CFS SUSCIR - Susp. Circ.,2038,123,123,0.054263866929779025,False,Available
+CFS 470 - Forgery,2,2,123,0.04896622387120738,True,Sparse: fewer than 20 weeks with calls
+CFS 647F - Intoxicated in Public,13,11,123,0.04590289398431492,True,Sparse: fewer than 20 weeks with calls
+CFS 1080 - Explosion,1,1,123,0.04214485476190972,True,Sparse: fewer than 20 weeks with calls
+CFS SEC - Security Check,3,3,123,0.034942755109113356,True,Sparse: fewer than 20 weeks with calls
+CFS INFO - Information,32,24,123,0.03214858734869692,False,Available
+CFS OUTAID - Outside Assist,3,2,123,0.031065452506658858,True,Sparse: fewer than 20 weeks with calls
+CFS 1067 - Call for Help,227,99,123,0.029776427823950867,False,Available
+CFS 484 - Theft,822,123,123,0.02794654453144129,False,Available
+CFS 244 - Caustic Chemicals,43,35,123,0.02551560532511702,False,Available
+CFS 537 - Defrauding Innkeeper,8,8,123,0.02278834067544986,True,Sparse: fewer than 20 weeks with calls
+CFS 215 - Carjacking,18,17,123,0.021151700266352276,True,Sparse: fewer than 20 weeks with calls
+CFS 594 - Vandalism,197,96,123,0.019656409852973403,False,Available
+CFS FNDPER - Found Person,28,27,123,0.01194601462380257,False,Available
+CFS 602L - Trespassing,490,120,123,0.007314310608814508,False,Available
+CFS 1033A - Audible Alarm,68,51,123,0.005604716331202727,False,Available
+CFS 23109 - Exhibition of Speed,33,29,123,0.005039122760293864,False,Available
+CFS 1071 - Shooting,9,9,123,0.0030827257962310352,True,Sparse: fewer than 20 weeks with calls
+CFS UNK - Unknown Problem,99,67,123,0.00023296774788686178,False,Available
+CFS FLAG - Flag Down,5,5,123,-9.432818986692918e-18,True,Sparse: fewer than 20 weeks with calls
+CFS 20002 - Hit & Run Prop.,527,121,123,-0.0004752647099789089,False,Available
+CFS 330 - Gambling,2,2,123,-0.0054406915412452475,True,Sparse: fewer than 20 weeks with calls
+CFS 20001 - Hit & Run Injuries,61,44,123,-0.006551835411962702,False,Available
+CFS CRTRPT - Court Order Violation,5,5,123,-0.012195618372871496,True,Sparse: fewer than 20 weeks with calls
+CFS 1033S - Silent Alarm,2,2,123,-0.02992380347684894,True,Sparse: fewer than 20 weeks with calls
+CFS 1091V - Vicious Animal,21,19,123,-0.030949303974517568,True,Sparse: fewer than 20 weeks with calls
+CFS 245 - Assault w/Deadly Weapon,101,67,123,-0.036729041642380764,False,Available
+CFS DAMAGE - Property Damage,32,26,123,-0.03823075275043081,False,Available
+CFS ADVICE - Advice,374,114,123,-0.039260968075997556,False,Available
+CFS 243E1 - Domestic Violence,43,35,123,-0.042161110483082326,False,Available
+CFS HATE - Hate Crime,3,3,123,-0.044607772479719185,True,Sparse: fewer than 20 weeks with calls
+CFS PRKVIO - Parking Violation,35,31,123,-0.04736306369102372,False,Available
+CFS ANIMAL - Animal Matter,83,62,123,-0.053316572437821945,False,Available
+CFS FOUND - Found Property,38,31,123,-0.06131756976004898,False,Available
+CFS PCVIO - PC Violation,55,44,123,-0.06832366029517929,False,Available
+CFS BPVIO - BP Code Violation,1,1,123,-0.0689643077922159,True,Sparse: fewer than 20 weeks with calls
+CFS TRFHAZ - Traffic Hazard,386,120,123,-0.06934424894115174,False,Available
+CFS 23152 - DUI,63,44,123,-0.0700945800118936,False,Available
+CFS 243 - Serious Battery,17,17,123,-0.07044805458072154,True,Sparse: fewer than 20 weeks with calls
+CFS 242 - Battery,1349,123,123,-0.0772913600142961,False,Available
+CFS 1091B - Barking Dog,3,3,123,-0.07955052758883253,True,Sparse: fewer than 20 weeks with calls
+CFS 1124 - Abandoned Vehicle,1,1,123,-0.09195241038962117,True,Sparse: fewer than 20 weeks with calls
+A4TECH,9,9,123,-0.09248177388693098,True,Sparse: fewer than 20 weeks with calls
+CFS BMCVIO - BMC Violation,100,64,123,-0.09362107156585477,False,Available
+CFS 5150 - Mentally Ill,914,123,123,-0.09471653960787008,False,Available
+CFS VCVIO - Vehicle Violation,24,22,123,-0.10305704067657588,False,Available
+CFS 1057 - Missing Person,45,37,123,-0.11018764394328552,False,Available
+CFS FADEST - Firearm Destruction,1,1,123,-0.11110916255412556,True,Sparse: fewer than 20 weeks with calls
+CFS 653M - Harrassing Phone Calls,43,31,123,-0.11361185402110109,False,Available
+CFS 273 5 - Domestic Violence,81,58,123,-0.11495790357646594,False,Available
+CFS LOST - Lost Property,3,3,123,-0.11969752282057983,True,Sparse: fewer than 20 weeks with calls
+CFS 415F - Family Disturbance,1502,123,123,-0.12054460007158502,False,Available
+CFS 212 5 - Res. Robbery,2,2,123,-0.12785625121926358,True,Sparse: fewer than 20 weeks with calls
+CFS 1042 - Welfare Check,2509,123,123,-0.1326535823956151,False,Available
+CFS 1079 - Bomb Threat,1,1,123,-0.14559131645023352,True,Sparse: fewer than 20 weeks with calls
+CFS AID - Aid to Citizen,1553,123,123,-0.1532971461212047,False,Available
+CFS CRTVIO - Court Order Violation,40,34,123,-0.17551046503493697,False,Available
+CFS 23103 - Reckless Vehicle,770,123,123,-0.1895441601439676,False,Available
+CFS ILLDMP - Illegal Dumping,7,7,123,-0.20890314262832937,True,Sparse: fewer than 20 weeks with calls
+CFS 1181 - Minor Injuries,962,123,123,-0.23182023766559512,False,Available
+CFS 1057AR - Missing At Risk,60,48,123,-0.24532143585244967,False,Available
+CFS A911 - Ascertain 911,2455,123,123,-0.2620462437731738,False,Available
+CFS W911 - Wireless 911,6058,123,123,-0.275778227053897,False,Available
