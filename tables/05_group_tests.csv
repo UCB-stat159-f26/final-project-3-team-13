@@ -1,0 +1,3 @@
+test,statistic,p_value,status
+Housing and arrest: chi-square,3.1876874021042942,0.07419490434074294,Available
+Ethnicity and duration: Kruskal–Wallis,5.848433899152377,0.32124748313415197,Available

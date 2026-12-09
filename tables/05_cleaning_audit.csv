@@ -1,0 +1,6 @@
+Stage,Person-stop records,Distinct stops
+Source records,10931,10650
+"Complete keys, exact copies removed",10931,10650
+Nonconflicting person-stop keys,10931,10650
+Recorded Berkeley,10492,10230
+Welfare checks,499,493
