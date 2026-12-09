@@ -2,10 +2,23 @@ import pandas as pd
 
 
 def summarize_monthly_crime(cases):
-    """
-    Calculate monthly case counts from January 2016
-    through June 2026 and compare the first six months
-    of 2025 and 2026.
+    """Count monthly Berkeley cases and compare January through June across years.
+
+    parameters:
+    cases : pandas.DataFrame
+        One row per distinct case with a monthly period column named month
+        and its corresponding integer year.
+
+    Returns:
+    monthly : pandas.Series
+        Case counts indexed by month from January 2016 through June 2026.
+    comparison : pandas.DataFrame
+        Counts indexed by month number 1 through 6 with integer columns
+        2025 and 2026.
+
+    Raises:
+    ValueError
+        If any month in the full analysis period has no records.
     """
 
     # Define the complete analysis period.
@@ -52,9 +65,20 @@ def summarize_monthly_crime(cases):
 
 
 def summarize_incident_changes(cases):
-    """
-    Calculate changes in recorded cases by incident type
-    between January–June 2025 and January–June 2026.
+    """Compare January through June case counts by incident type in 2025 and 2026.
+
+    parameters:
+    cases : pandas.DataFrame
+        One row per case with Incident_Type, monthly period month, and integer
+        year. Missing incident types are grouped under "Unknown".
+
+    Returns:
+    types : pandas.DataFrame
+        Counts indexed by incident type, with integer columns 2025 and 2026
+        and a change column equal to the 2026 count minus the 2025 count.
+    highlights : pandas.DataFrame
+        Up to five decreases and five increases of greatest magnitude, using
+        the same columns and sorted by change from lowest to highest.
     """
 
     # Restrict the analysis to the same six months
@@ -100,9 +124,22 @@ def summarize_incident_changes(cases):
 
 
 def summarize_zip_counts(cases, focus):
-    """
-    Calculate January–June case counts by ZIP code
-    for a selected incident type in 2024, 2025, and 2026.
+    """Count January through June cases by ZIP for one incident type in 2024-2026.
+
+    parameters:
+    cases : pandas.DataFrame
+        One row per case with Incident_Type, ZIP_Code, monthly period month,
+        and integer year.
+    focus : str
+        Exact incident type to select. "Unknown" also matches missing types.
+
+    Returns:
+    zip_counts : pandas.DataFrame
+        Counts indexed by trimmed five-digit ZIP code, with year columns
+        2024, 2025, and 2026, sorted by descending 2026 count.
+    missing_zip : pandas.Series
+        Counts by year for selected cases with missing or malformed ZIP codes
+        or the placeholder 00000.
     """
 
     years = [2024, 2025, 2026]

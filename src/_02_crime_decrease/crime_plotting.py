@@ -4,7 +4,18 @@ import matplotlib.pyplot as plt
 
 
 def save_figure(fig, save_path):
-    """Save a figure to the specified output directory."""
+    """Save a figure at 150 dpi, creating parent directories as needed.
+
+    parameters:
+    fig : matplotlib.figure.Figure
+        Figure to write with a tight bounding box.
+    save_path : str or pathlib.Path or None
+        Output filename. Passing None skips the file write.
+
+    Returns:
+    None
+        The figure stays open for the caller.
+    """
 
     if save_path is not None:
 
@@ -28,9 +39,22 @@ def plot_crime_trends(
     comparison,
     save_path=None
 ):
-    """
-    Plot long-term monthly crime trends and compare
-    January–June case counts in 2025 and 2026.
+    """Plot monthly crime trends and the January through June comparison.
+
+    parameters:
+    monthly : pandas.Series
+        Monthly case counts in chronological order with a monthly PeriodIndex
+        covering January 2016 through June 2026.
+    comparison : pandas.DataFrame
+        Counts for January through June in month order with integer columns
+        2025 and 2026, as returned by summarize_monthly_crime.
+    save_path : str or pathlib.Path, optional
+        Output filename for saving a copy of the figure.
+
+    Returns:
+    matplotlib.figure.Figure
+        Two panels showing monthly counts with a trailing 12-month mean and
+        grouped monthly bars with the overall percentage change.
     """
 
     fig, axes = plt.subplots(
@@ -121,9 +145,24 @@ def plot_incident_changes(
     focus,
     save_path=None
 ):
-    """
-    Plot the largest changes in incident types and
-    the geographic distribution of the selected type.
+    """Plot changes by incident type and ZIP counts for the selected type.
+
+    parameters:
+    highlights : pandas.DataFrame
+        Incident types indexed by name with columns 2025, 2026, and change
+        from summarize_incident_changes.
+    zip_counts : pandas.DataFrame
+        ZIP-indexed counts for focus, with columns 2024, 2025, and 2026 in
+        that order, sorted by descending 2026 count.
+    focus : str
+        Incident type represented by zip_counts.
+    save_path : str or pathlib.Path, optional
+        Output filename for saving a copy of the figure.
+
+    Returns:
+    matplotlib.figure.Figure
+        Two panels showing signed changes and counts by ZIP. An empty ZIP
+        table produces a message in the second panel.
     """
 
     fig, axes = plt.subplots(

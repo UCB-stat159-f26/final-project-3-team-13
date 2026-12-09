@@ -2,9 +2,28 @@ import pandas as pd
 
 
 def clean_crime_data(raw):
-    """
-    Clean the crime dataset and return one observation
-    per distinct case, along with a cleaning audit.
+    """Identify distinct Berkeley cases and assign their local occurrence month.
+
+    parameters:
+    raw : pandas.DataFrame
+        Source records with City, Case_Number, Occurred_Datetime, and
+        Incident_Type. Occurrence timestamps are parsed as UTC and
+        converted to America/Los_Angeles.
+
+    Returns:
+    cases : pandas.DataFrame
+        One row per eligible case number, sorted by occurrence time. Includes
+        the source fields, local timestamp occurred, monthly period month,
+        and integer year.
+    audit : pandas.DataFrame
+        Stage and Count columns tracking the source rows through the city,
+        identifier, date, and distinct-case filters.
+
+    Raises:
+    ValueError
+        If a Berkeley case number has multiple valid occurrence timestamps
+        or inconsistent incident types, including a mix of missing and
+        recorded types.
     """
 
     # Only include cases that occurred in Berkeley.

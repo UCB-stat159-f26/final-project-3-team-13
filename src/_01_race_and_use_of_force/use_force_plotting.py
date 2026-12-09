@@ -26,7 +26,18 @@ POINT_COLOR = "#235d79"
 
 
 def save_figure(fig, save_path):
-    """Save a figure to the specified path."""
+    """Save a figure at 150 dpi, creating parent directories as needed.
+
+    parameters:
+    fig : matplotlib.figure.Figure
+        Figure to write with a tight bounding box.
+    save_path : str or pathlib.Path or None
+        Output filename. Passing None skips the file write.
+
+    Returns:
+    None
+        The figure stays open for the caller.
+    """
 
     if save_path is not None:
         save_path = Path(save_path)
@@ -43,7 +54,19 @@ def save_figure(fig, save_path):
 
 
 def plot_force_levels(force_table, save_path=None):
-    """Plot force-level distributions for the top ten reasons."""
+    """Plot force-level shares for the ten most frequent reasons.
+
+    parameters:
+    force_table : pandas.DataFrame
+        Output of summarize_force_levels, indexed by reason in descending
+        frequency with Total and the four level percentage columns.
+    save_path : str or pathlib.Path, optional
+        Output filename for saving a copy of the figure.
+
+    Returns:
+    matplotlib.figure.Figure
+        Stacked horizontal bars showing percentages and reason totals.
+    """
 
     top = force_table.head(10)
 
@@ -137,9 +160,19 @@ def plot_force_levels(force_table, save_path=None):
 
 
 def plot_upper_force_rates(rate_table, save_path=None):
-    """
-    Plot overall and reason-specific Level 3–4 rates
-    using a common percentage scale.
+    """Compare overall and reason-specific upper-level force rates by race.
+
+    parameters:
+    rate_table : pandas.DataFrame
+        Output of summarize_upper_force_rates with Race, Use of Force Reason,
+        eligible, upper_count, and rate_pct. Overall rows define the races
+        displayed in each panel.
+    save_path : str or pathlib.Path, optional
+        Output filename for saving a copy of the figure.
+
+    Returns:
+    matplotlib.figure.Figure
+        Four panels on a shared percentage scale with count labels.
     """
 
     overall = rate_table.loc[
@@ -295,9 +328,18 @@ def plot_upper_force_rates(rate_table, save_path=None):
     return fig
 
 def plot_reported_as_armed(armed_table, save_path=None):
-    """
-    Plot the percentage of eligible subject-use pairs
-    reported as armed for each racial group.
+    """Plot reported-as-armed rates by recorded race.
+
+    parameters:
+    armed_table : pandas.DataFrame
+        Output of summarize_reported_as_armed with Race, armed_count,
+        eligible, and rate_pct.
+    save_path : str or pathlib.Path, optional
+        Output filename for saving a copy of the figure.
+
+    Returns:
+    matplotlib.figure.Figure
+        Dot plot ordered by descending rate, with counts and denominators.
     """
 
     table = armed_table.sort_values(

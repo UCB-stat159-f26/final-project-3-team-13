@@ -16,7 +16,17 @@ UNKNOWN_LABELS = {
 
 
 def known_values(series):
-    """Identify nonmissing and nonunknown values."""
+    """Identify entries with a known analytical value.
+
+    parameters:
+    series : pandas.Series
+        Values to check for missing entries, blanks, and labels in
+        UNKNOWN_LABELS. Text comparisons ignore case and outer whitespace.
+
+    Returns:
+    pandas.Series
+        Boolean mask with the input index, true for each known value.
+    """
     return (
         series.notna()
         & ~series.astype("string").str.strip().str.casefold().isin(
@@ -26,9 +36,22 @@ def known_values(series):
 
 
 def deduplicate_records(df, keys, value_columns):
-    """
-    Count identical analytical records once and exclude keys
-    associated with conflicting analytical values.
+    """Keep one record per complete key with consistent analytical values.
+
+    parameters:
+    df : pandas.DataFrame
+        Source rows containing the key and value columns.
+    keys : list of str
+        Columns that together identify one observation.
+    value_columns : list of str
+        Fields that must agree across all rows sharing a key.
+
+    Returns:
+    records : pandas.DataFrame
+        First matching row for each complete, consistent key, with all
+        source columns preserved. All rows for conflicting keys are excluded.
+    conflict_count : int
+        Number of distinct complete keys with conflicting values.
     """
     records = df.dropna(subset=keys)
 
@@ -51,7 +74,30 @@ def deduplicate_records(df, keys, value_columns):
 
 
 def clean_force_data(df):
-    """Clean the source data and construct both units of analysis."""
+    """Build use-level and subject-use datasets for classified force in Berkeley.
+
+    parameters:
+    df : pandas.DataFrame
+        Source records with City, Incident Number, Use of Force Number,
+        Subject_Incident Number, Use of Force Reason, Use of Force Level,
+        and Race.
+
+    Returns:
+    uses_with_reason : pandas.DataFrame
+        One row per force ID with a consistent classified level and known reason.
+    known_race : pandas.DataFrame
+        One row per consistent force ID and subject ID pair with known race.
+        Reasons may be unknown. The upper_level flag marks Levels 3 and 4.
+    audit : pandas.DataFrame
+        Stage and Count columns recording eligibility at each cleaning step.
+    checks : pandas.DataFrame
+        Check and Count columns reporting distinct source IDs, missing IDs,
+        conflicting keys, and exclusions for unknown or missing race.
+
+    Raises:
+    ValueError
+        If no Berkeley record has a force level from Level 1 through Level 4.
+    """
 
     raw = df.copy()
 
@@ -166,7 +212,20 @@ def clean_force_data(df):
 
 
 def summarize_date_coverage(df, date_column):
-    """Report the observed start and end dates."""
+    """Summarize the range and completeness of a date field.
+
+    parameters:
+    df : pandas.DataFrame
+        Source records containing the date field.
+    date_column : str
+        Name of the column to parse as dates.
+
+    Returns:
+    pandas.DataFrame
+        One row with the earliest and latest valid timestamps, the number
+        of valid dates, and the combined count of missing or invalid dates.
+        Both timestamps are NaT when there are no valid dates.
+    """
 
     dates = pd.to_datetime(
         df[date_column],

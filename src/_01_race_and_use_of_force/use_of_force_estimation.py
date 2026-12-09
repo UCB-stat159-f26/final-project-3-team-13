@@ -19,8 +19,17 @@ RATE_PANELS = ["All reported reasons"] + SELECTED_REASONS
 
 
 def summarize_force_levels(uses):
-    """
-    Calculate force-level counts and percentages for each reason.
+    """Count classified uses and calculate their percentage within each reason.
+
+    parameters:
+    uses : pandas.DataFrame
+        One row per eligible use with Use of Force Reason and Use of Force
+        Level, as returned by clean_force_data.
+
+    Returns:
+    pandas.DataFrame
+        Table indexed by reason and sorted by descending Total. Each of the
+        four levels has a count and a percentage of that reason's total.
     """
 
     counts = pd.crosstab(
@@ -52,8 +61,19 @@ def summarize_force_levels(uses):
 
 
 def summarize_upper_force_rates(pairs):
-    """
-    Calculate Level 3–4 rates overall and within each known reason.
+    """Calculate Level 3 or 4 force rates by race, overall and by reason.
+
+    parameters:
+    pairs : pandas.DataFrame
+        One row per eligible subject-use pair with known Race, Use of Force
+        Reason, and a boolean upper_level indicator.
+
+    Returns:
+    pandas.DataFrame
+        Rows keyed by reason and race, with upper_count, eligible, and
+        rate_pct (100 times upper_count divided by eligible). Overall rows
+        labeled "All reported reasons" include pairs with unknown reasons.
+        Reason-specific rows include only known reasons.
     """
 
     overall = (
@@ -95,9 +115,18 @@ def summarize_upper_force_rates(pairs):
 
 
 def summarize_reported_as_armed(pairs):
-    """
-    Calculate the proportion of pairs within each recorded race
-    associated with the reason 'Reported as Armed'.
+    """Calculate the share of eligible pairs reported as armed within each race.
+
+    parameters:
+    pairs : pandas.DataFrame
+        One row per subject-use pair with known Race and a Use of Force
+        Reason column. Only pairs with a known reason enter the denominator.
+
+    Returns:
+    pandas.DataFrame
+        One row per eligible race, sorted by decreasing eligible count.
+        armed_count counts the exact reason "Reported as Armed" and rate_pct
+        is 100 times armed_count divided by eligible.
     """
 
     eligible = pairs.loc[
