@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pandas as pd
 
 
@@ -238,3 +240,24 @@ def summarize_date_coverage(df, date_column):
         "Valid dates": [dates.notna().sum()],
         "Missing or invalid dates": [dates.isna().sum()]
     })
+
+
+def save_cleaning_tables(audit, checks, table_dir):
+    """Write the use-of-force cleaning audit and quality checks.
+
+    parameters:
+    audit : pandas.DataFrame
+        Counts by cleaning stage.
+    checks : pandas.DataFrame
+        Counts for each data quality check.
+    table_dir : str or pathlib.Path
+        Directory for the exported CSV files.
+
+    Returns:
+    None
+        Writes the 01_ tables to disk.
+    """
+    table_dir = Path(table_dir)
+    table_dir.mkdir(parents=True, exist_ok=True)
+    audit.to_csv(table_dir / "01_force_cleaning_data.csv", index=False)
+    checks.to_csv(table_dir / "01_force_data_checks.csv", index=False)

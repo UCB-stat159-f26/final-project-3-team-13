@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pandas as pd
 
 from .use_of_force_cleaning import (
@@ -154,3 +156,27 @@ def summarize_reported_as_armed(pairs):
         "eligible",
         ascending=False
     ).reset_index(drop=True)
+
+
+def save_force_tables(force_table, rate_table, armed_table, table_dir):
+    """Write the three use-of-force summary tables.
+
+    parameters:
+    force_table : pandas.DataFrame
+        Force counts and percentages indexed by reason.
+    rate_table : pandas.DataFrame
+        Level 3 and 4 rates by race and reported reason.
+    armed_table : pandas.DataFrame
+        Reported-as-armed rates by race.
+    table_dir : str or pathlib.Path
+        Directory for the exported CSV files.
+
+    Returns:
+    None
+        Writes the 01_ tables to disk.
+    """
+    table_dir = Path(table_dir)
+    table_dir.mkdir(parents=True, exist_ok=True)
+    force_table.to_csv(table_dir / "01_force_levels_by_reason.csv", index=True)
+    rate_table.to_csv(table_dir / "01_force_levels_by_race.csv", index=False)
+    armed_table.to_csv(table_dir / "01_reported_as_armed_by_race.csv", index=False)

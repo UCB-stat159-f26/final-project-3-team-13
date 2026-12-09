@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pandas as pd
 
 
@@ -114,3 +116,21 @@ def clean_crime_data(raw):
     })
 
     return cases, audit 
+
+
+def save_cleaning_audit(audit, table_dir):
+    """Write the crime case cleaning audit.
+
+    parameters:
+    audit : pandas.DataFrame
+        Record counts by cleaning stage.
+    table_dir : str or pathlib.Path
+        Directory for the exported CSV files.
+
+    Returns:
+    None
+        Writes the 02_ tables to disk.
+    """
+    table_dir = Path(table_dir)
+    table_dir.mkdir(parents=True, exist_ok=True)
+    audit.to_csv(table_dir / "02_crime_cleaning_audit.csv", index=False)

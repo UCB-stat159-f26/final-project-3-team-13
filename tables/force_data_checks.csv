@@ -1,0 +1,8 @@
+Check,Count
+Distinct source incidents,1969
+Distinct source subject incident IDs,1917
+Classified rows missing force ID,0
+Classified rows missing subject ID,42
+Excluded conflicting force IDs,0
+Excluded conflicting subject-use keys,0
+Pairs excluded for missing or unknown race,64

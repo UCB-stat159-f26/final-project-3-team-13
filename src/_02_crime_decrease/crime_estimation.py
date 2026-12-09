@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pandas as pd
 
 
@@ -189,3 +191,42 @@ def summarize_zip_counts(cases, focus):
     )
 
     return zip_counts, missing_zip
+
+
+def save_monthly_comparison(comparison_table, table_dir):
+    """Write the January through June comparison of recorded cases.
+
+    parameters:
+    comparison_table : pandas.DataFrame
+        Counts and changes indexed by month, including the total row.
+    table_dir : str or pathlib.Path
+        Directory for the exported CSV files.
+
+    Returns:
+    None
+        Writes the 02_ tables to disk.
+    """
+    table_dir = Path(table_dir)
+    table_dir.mkdir(parents=True, exist_ok=True)
+    comparison_table.to_csv(table_dir / "02_crime_monthly_comparison.csv", index=True)
+
+
+def save_incident_tables(types, zip_counts, table_dir):
+    """Write the incident-type changes and the selected type's ZIP counts.
+
+    parameters:
+    types : pandas.DataFrame
+        Yearly counts and changes indexed by incident type.
+    zip_counts : pandas.DataFrame
+        Counts for the selected incident type indexed by ZIP code.
+    table_dir : str or pathlib.Path
+        Directory for the exported CSV files.
+
+    Returns:
+    None
+        Writes the 02_ tables to disk.
+    """
+    table_dir = Path(table_dir)
+    table_dir.mkdir(parents=True, exist_ok=True)
+    types.to_csv(table_dir / "02_crime_incident_type_changes.csv", index=True)
+    zip_counts.to_csv(table_dir / "02_crime_zip_comparison.csv", index=True)
