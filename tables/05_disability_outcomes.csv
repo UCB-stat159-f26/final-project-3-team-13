@@ -1,0 +1,13 @@
+DisabilityRecorded,outcome,count,eligible,rate_pct,sparse_cell
+False,Arrest,50,281,17.793594306049823,False
+False,Citation,28,281,9.9644128113879,False
+False,NoAction,58,281,20.640569395017792,False
+False,PsychiatricHold,61,281,21.708185053380785,False
+False,Transport,13,281,4.6263345195729535,False
+False,Warning,68,281,24.199288256227756,False
+True,Arrest,11,218,5.045871559633028,False
+True,Citation,4,218,1.834862385321101,False
+True,NoAction,23,218,10.55045871559633,False
+True,PsychiatricHold,145,218,66.5137614678899,False
+True,Transport,8,218,3.669724770642202,False
+True,Warning,30,218,13.761467889908257,False

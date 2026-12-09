@@ -1,0 +1,49 @@
+PerceivedEthnicity,outcome,count,eligible,rate_pct,sparse_cell
+Asian,Arrest,2,18,11.11111111111111,True
+Asian,Citation,1,18,5.555555555555555,True
+Asian,NoAction,0,18,0.0,True
+Asian,PsychiatricHold,10,18,55.55555555555556,True
+Asian,Transport,0,18,0.0,True
+Asian,Warning,5,18,27.77777777777778,True
+Black/African American,Arrest,19,188,10.106382978723405,False
+Black/African American,Citation,9,188,4.787234042553192,False
+Black/African American,NoAction,36,188,19.148936170212767,False
+Black/African American,PsychiatricHold,73,188,38.829787234042556,False
+Black/African American,Transport,12,188,6.382978723404255,False
+Black/African American,Warning,38,188,20.21276595744681,False
+Hispanic/Latine(x),Arrest,10,59,16.949152542372882,False
+Hispanic/Latine(x),Citation,4,59,6.779661016949152,False
+Hispanic/Latine(x),NoAction,9,59,15.254237288135593,False
+Hispanic/Latine(x),PsychiatricHold,21,59,35.59322033898305,False
+Hispanic/Latine(x),Transport,1,59,1.694915254237288,False
+Hispanic/Latine(x),Warning,13,59,22.033898305084747,False
+Middle Eastern or South Asian,Arrest,7,20,35.0,True
+Middle Eastern or South Asian,Citation,2,20,10.0,True
+Middle Eastern or South Asian,NoAction,1,20,5.0,True
+Middle Eastern or South Asian,PsychiatricHold,8,20,40.0,True
+Middle Eastern or South Asian,Transport,0,20,0.0,True
+Middle Eastern or South Asian,Warning,2,20,10.0,True
+Multiracial,Arrest,0,14,0.0,True
+Multiracial,Citation,2,14,14.285714285714286,True
+Multiracial,NoAction,3,14,21.428571428571427,True
+Multiracial,PsychiatricHold,8,14,57.142857142857146,True
+Multiracial,Transport,0,14,0.0,True
+Multiracial,Warning,1,14,7.142857142857143,True
+Native American,Arrest,0,2,0.0,True
+Native American,Citation,0,2,0.0,True
+Native American,NoAction,0,2,0.0,True
+Native American,PsychiatricHold,1,2,50.0,True
+Native American,Transport,0,2,0.0,True
+Native American,Warning,1,2,50.0,True
+Pacific Islander,Arrest,0,1,0.0,True
+Pacific Islander,Citation,0,1,0.0,True
+Pacific Islander,NoAction,0,1,0.0,True
+Pacific Islander,PsychiatricHold,1,1,100.0,True
+Pacific Islander,Transport,0,1,0.0,True
+Pacific Islander,Warning,0,1,0.0,True
+White,Arrest,23,197,11.6751269035533,False
+White,Citation,14,197,7.106598984771574,False
+White,NoAction,32,197,16.243654822335024,False
+White,PsychiatricHold,84,197,42.63959390862944,False
+White,Transport,8,197,4.060913705583756,False
+White,Warning,38,197,19.289340101522843,False
