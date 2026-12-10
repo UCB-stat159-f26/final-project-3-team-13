@@ -1,4 +1,4 @@
-# Stat 159 Final Project: Analysis of Berkeley Police Department Datasets
+# Behind Berkeley’s Policing Numbers (STAT159 Final Project)
 
 ### Team 13: Jackie Dai, Jennifer Huang, Diego Vanegas
 
