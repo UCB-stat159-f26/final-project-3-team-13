@@ -1,0 +1,37 @@
+Incident_Type,2025,2026,change
+2nd Response,5,8,3
+Alcohol Related Offense,29,32,3
+Arson,33,24,-9
+Assault/Battery Felony,87,94,7
+Assault/Battery Misdemeanor,294,281,-13
+Brandishing a weapon,41,45,4
+Burglary Auto,335,298,-37
+Burglary Commercial,141,93,-48
+Burglary Residential,196,174,-22
+Child Abuse,30,29,-1
+City Incident Documentation,2,1,-1
+Disturbance,506,456,-50
+Disturbance - Noise,3,0,-3
+Domestic violence,137,166,29
+Fraud/Forgery,190,174,-16
+Gun/Weapon,30,16,-14
+Homicide,1,1,0
+Identity Theft,85,99,14
+Kidnapping,1,0,-1
+Missing Junvenile,2,1,-1
+Municipal Code Offense,0,1,1
+Narcotics Violation,184,157,-27
+Outside Agency Report,18,7,-11
+"Prostitution, gambling, etc.",6,0,-6
+Robbery,73,68,-5
+Runaway Juvenile (601 W&I),4,0,-4
+Sexual Assault Felony,54,29,-25
+Sexual Assault Misdemeanor,23,22,-1
+Theft Felony (over $950),276,290,14
+Theft Misdemeanor (Under $950),899,991,92
+Theft from Auto,262,239,-23
+Theft from Person,16,10,-6
+Vandalism,258,258,0
+Vehicle Code Violation,144,153,9
+Vehicle Recovered,13,17,4
+Vehicle Stolen,268,275,7

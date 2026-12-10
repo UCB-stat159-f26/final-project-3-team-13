@@ -1,0 +1,101 @@
+Use of Force Reason,Race,upper_count,eligible,rate_pct
+All reported reasons,Asian,16,295,5.423728813559322
+All reported reasons,Bi-Racial,7,92,7.608695652173914
+All reported reasons,Black,217,4048,5.3606719367588935
+All reported reasons,Hispanic,55,1301,4.227517294388932
+All reported reasons,Indian,0,65,0.0
+All reported reasons,Native American,3,20,15.0
+All reported reasons,Other,22,480,4.583333333333333
+All reported reasons,White,153,2442,6.2653562653562656
+5150 Detention,Asian,3,83,3.614457831325301
+5150 Detention,Bi-Racial,0,24,0.0
+5150 Detention,Black,15,476,3.1512605042016806
+5150 Detention,Hispanic,5,140,3.571428571428571
+5150 Detention,Other,0,67,0.0
+5150 Detention,White,15,438,3.4246575342465753
+Assault on Citizen,Asian,5,44,11.363636363636363
+Assault on Citizen,Black,16,255,6.2745098039215685
+Assault on Citizen,Hispanic,3,103,2.912621359223301
+Assault on Citizen,Other,2,20,10.0
+Assault on Citizen,White,4,101,3.9603960396039604
+Assault on Officer,Asian,3,22,13.636363636363635
+Assault on Officer,Bi-Racial,3,30,10.0
+Assault on Officer,Black,11,207,5.314009661835748
+Assault on Officer,Hispanic,7,56,12.5
+Assault on Officer,Indian,0,14,0.0
+Assault on Officer,Other,6,52,11.538461538461538
+Assault on Officer,White,31,151,20.52980132450331
+Block Search,Black,0,24,0.0
+Block Search,White,0,2,0.0
+Clearing Outdoor Area,Black,0,1,0.0
+Clearing Outdoor Area,Hispanic,0,7,0.0
+Clearing Outdoor Area,White,0,23,0.0
+Clearing a Structure,Asian,0,10,0.0
+Clearing a Structure,Bi-Racial,0,4,0.0
+Clearing a Structure,Black,1,69,1.4492753623188406
+Clearing a Structure,Hispanic,0,54,0.0
+Clearing a Structure,Indian,0,12,0.0
+Clearing a Structure,Other,0,18,0.0
+Clearing a Structure,White,1,36,2.7777777777777777
+Clearing a Vehicle,Asian,0,8,0.0
+Clearing a Vehicle,Black,0,48,0.0
+Clearing a Vehicle,Hispanic,0,41,0.0
+Clearing a Vehicle,Indian,0,6,0.0
+Clearing a Vehicle,Other,0,3,0.0
+Clearing a Vehicle,White,0,8,0.0
+Combative,Asian,0,6,0.0
+Combative,Bi-Racial,0,2,0.0
+Combative,Black,11,234,4.700854700854701
+Combative,Hispanic,1,68,1.4705882352941175
+Combative,Indian,0,1,0.0
+Combative,Other,1,83,1.2048192771084338
+Combative,White,15,230,6.521739130434782
+Damaging Property,Black,0,30,0.0
+Damaging Property,White,0,7,0.0
+Effect an Arrest,Asian,4,75,5.333333333333334
+Effect an Arrest,Bi-Racial,1,22,4.545454545454546
+Effect an Arrest,Black,65,1426,4.55820476858345
+Effect an Arrest,Hispanic,21,440,4.772727272727273
+Effect an Arrest,Indian,0,10,0.0
+Effect an Arrest,Native American,1,6,16.666666666666664
+Effect an Arrest,Other,7,166,4.216867469879518
+Effect an Arrest,White,46,820,5.609756097560976
+Fleeing,Asian,0,4,0.0
+Fleeing,Bi-Racial,1,2,50.0
+Fleeing,Black,26,251,10.358565737051793
+Fleeing,Hispanic,8,100,8.0
+Fleeing,Other,0,8,0.0
+Fleeing,White,16,147,10.884353741496598
+Forced DUI Blood Draw,Black,0,8,0.0
+Forced DUI Blood Draw,Hispanic,0,12,0.0
+Forced DUI Blood Draw,White,0,16,0.0
+Perceived as Armed,Asian,0,7,0.0
+Perceived as Armed,Bi-Racial,0,1,0.0
+Perceived as Armed,Black,11,124,8.870967741935484
+Perceived as Armed,Hispanic,3,50,6.0
+Perceived as Armed,Indian,0,1,0.0
+Perceived as Armed,Other,1,6,16.666666666666664
+Perceived as Armed,White,0,19,0.0
+Reported as Armed,Asian,1,11,9.090909090909092
+Reported as Armed,Bi-Racial,2,7,28.57142857142857
+Reported as Armed,Black,10,246,4.0650406504065035
+Reported as Armed,Hispanic,1,77,1.2987012987012987
+Reported as Armed,Other,1,14,7.142857142857142
+Reported as Armed,White,0,42,0.0
+Resisting Arrest,Asian,0,15,0.0
+Resisting Arrest,Black,47,554,8.483754512635379
+Resisting Arrest,Hispanic,5,85,5.88235294117647
+Resisting Arrest,Indian,0,21,0.0
+Resisting Arrest,Native American,2,14,14.285714285714285
+Resisting Arrest,Other,4,33,12.121212121212121
+Resisting Arrest,White,14,304,4.605263157894736
+Resisting DNA Buccal Swab,Black,0,7,0.0
+Resisting Jail Transfer,Black,3,47,6.382978723404255
+Resisting Jail Transfer,Hispanic,0,27,0.0
+Resisting Jail Transfer,Other,0,4,0.0
+Resisting Jail Transfer,White,2,49,4.081632653061225
+brandishing a weapon,Asian,0,10,0.0
+brandishing a weapon,Black,1,41,2.4390243902439024
+brandishing a weapon,Hispanic,1,40,2.5
+brandishing a weapon,Other,0,6,0.0
+brandishing a weapon,White,9,49,18.367346938775512
