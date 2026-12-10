@@ -37,6 +37,8 @@ project:
         - file: notebooks/06_police_patrol_alignment.ipynb
     - file: notebooks/Author_Contributions_and_Reflections.ipynb
       title: Author Contributions and Reflections
+    - file: README.md
+      title: README
 
 site:
   title: Berkeley Police Data Analysis | Team 13
