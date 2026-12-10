@@ -1,0 +1,48 @@
+# Run `make site` to refresh the notebook outputs and build the site.
+# If the outputs are already saved, `myst build --html` builds the site
+# directly into _build/html. Use `myst start` for a live preview.
+# Once GitHub Pages is configured, the workflow publishes from main.
+
+version: 1
+
+project:
+  title: "Stat 159 Final Project: Analysis of Berkeley Police Department Datasets (Team 13)"
+  description: >-
+    A STAT 159 final project using Berkeley Police Department open data
+    to examine reported crime, use of force, searches during traffic
+    stops, welfare checks, and patterns in calls for service.
+
+  authors:
+    - name: Jackie Dai
+    - name: Jennifer Huang
+    - name: Diego Vanegas
+
+  github: https://github.com/UCB-stat159-f26/final-project-3-team-13
+
+  license:
+    code: MIT
+
+  # Land on the Main Report. MyST shows the saved notebook
+  # outputs, so run the analyses before building or publishing.
+  toc:
+    - file: notebooks/Main_Report.ipynb
+      title: Main Report
+    - title: Analysis notebooks
+      children:
+        - file: notebooks/01_race_and_use_of_force.ipynb
+        - file: notebooks/02_crime_decrease.ipynb
+        - file: notebooks/03_stop_search_disparities.ipynb
+        - file: notebooks/04_weekly_calls_and_stops.ipynb
+        - file: notebooks/05_welfare_check_disparities.ipynb
+        - file: notebooks/06_police_patrol_alignment.ipynb
+    - file: notebooks/Author_Contributions_and_Reflections.ipynb
+      title: Author Contributions and Reflections
+
+site:
+  title: Berkeley Police Data Analysis | Team 13
+  template: book-theme
+
+  # Link to a runnable copy from the site header
+  actions:
+    - title: Launch Binder
+      url: https://mybinder.org/v2/gh/UCB-stat159-f26/final-project-3-team-13/main?urlpath=lab/tree/notebooks/Main_Report.ipynb
