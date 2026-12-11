@@ -114,3 +114,20 @@ git log -1 --oneline
 ```
 
 There is no need to reset or restage the files solely because the pager displayed repeated lines.
+
+
+Conversation 5
+
+User: Jackie Dai
+AI tool: OpenAI ChatGPT
+Model: 6.2 Medium
+
+User prompt:
+
+According to the project spec: https://stat159.berkeley.edu/fall-2026/hws/proj03/proj03.html, use the contents of this repository to write the README.md. Here are example READMEs, use the same structure.
+
+AI response:
+
+Reformatted [README.md](./README.md) to match the examples. It opens with the Binder badge and report links, then pairs each research question with its notebook, dataset, and analyst. The six key findings link directly to their result tables.
+
+The README also includes an annotated repository tree and separate sections for setup, running the analyses, testing, team members, and licensing. All 20 local links were verified.
