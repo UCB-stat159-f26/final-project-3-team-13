@@ -1,0 +1,116 @@
+AI Documentation
+
+Conversation 1
+
+User: Diego Vanegas
+AI tool: OpenAI ChatGPT
+Model: 6.2 Medium
+
+User prompt:
+
+I am having trouble importing functions from my Python scripts into my Jupyter notebooks. How can I ensure that Python recognizes the src directory when running a notebook from the notebooks directory?
+
+AI response:
+
+Determine the project root based on the current working directory and add it to Python's module search path before importing the functions.
+
+```python
+from pathlib import Path
+import sys
+
+project_root = (
+    Path("..") if Path.cwd().name == "notebooks"
+    else Path(".")
+)
+
+root_for_imports = str(project_root.resolve())
+
+if root_for_imports not in sys.path:
+    sys.path.insert(0, root_for_imports)
+```
+
+This allows the notebook to access modules in src/ whether it is executed from the repository root or the notebooks directory.
+
+
+Conversation 2
+
+User: Diego Vanegas
+AI tool: OpenAI ChatGPT
+Model: 6.2 Medium
+
+User prompt:
+
+If I clear my current tables folder, will a new one be created after I rerun the notebooks?
+
+AI response:
+
+Use pathlib to ensure that the output directories exist before saving any analytical tables or figures.
+
+```python
+table_dir = project_root / "tables"
+figure_dir = project_root / "figures"
+
+table_dir.mkdir(parents=True, exist_ok=True)
+figure_dir.mkdir(parents=True, exist_ok=True)
+```
+
+The parents argument creates any necessary parent directories, while exist_ok prevents an error if the directory already exists.
+
+There is no need to manually delete the existing directories before running the notebooks. Saving outputs under the same filenames will overwrite the previous versions. Avoid deleting outputs belonging to other team members.
+
+
+Conversation 3
+
+User: Diego Vanegas
+AI tool: OpenAI ChatGPT
+Model: 6.2 Medium
+
+User prompt:
+
+My welfare check unit tests passed, but I received the following warning when testing the plotting functions:
+
+PendingDeprecationWarning: vert: bool will be deprecated in a future version. Use orientation: {'vertical', 'horizontal'} instead.
+
+Does this indicate a problem with my code?
+
+AI response:
+
+This warning originates from Seaborn's internal implementation of boxplots and concerns future compatibility with Matplotlib.
+
+It does not indicate that the test failed. Since the test output reports OK, the plotting function completed successfully.
+
+Avoid unnecessarily changing package versions when working in a shared project environment, as doing so could introduce compatibility problems for other team members.
+
+If a future dependency update causes the warning to become an error, review the relevant plotting API and update the implementation accordingly.
+
+
+Conversation 4
+
+User: Diego Vanegas
+AI tool: OpenAI ChatGPT
+Model: 6.2 Medium
+
+User prompt:
+
+When I run git diff --cached --stat before committing my generated figures and tables, the terminal displays repeated lines, skipping messages, and a percentage at the bottom. I cannot continue entering commands. How do I resolve this?
+
+AI response:
+
+Git is displaying its output through a terminal pager called less. The repeated lines and percentage indicator are part of the pager's display rather than duplicate files or a Git error.
+
+Press q to exit the pager and return to the PowerShell terminal.
+
+To prevent the pager from opening for this command, use:
+
+```powershell
+git --no-pager diff --cached --stat
+```
+
+Check whether the intended commit was completed using:
+
+```powershell
+git status
+git log -1 --oneline
+```
+
+There is no need to reset or restage the files solely because the pager displayed repeated lines.
