@@ -1,10 +1,10 @@
 # Behind Berkeley’s Policing Numbers
 
-*STAT 159 Final Project · Fall 2026 · Team 13*
+### STAT 159 Final Project · Fall 2026 · Team 13
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/UCB-stat159-f26/final-project-3-team-13/main)
 
-[Read the main report](notebooks/Main_Report.ipynb) · [Author contributions and reflections](notebooks/Author_Contributions_and_Reflections.ipynb)
+[Main report](notebooks/Main_Report.ipynb) · [Author contributions and reflections](notebooks/Author_Contributions_and_Reflections.ipynb)
 
 ## Overview
 
@@ -21,12 +21,12 @@ A citywide crime count can show whether reported cases rose or fell. Understandi
 
 ## Key findings
 
-1. **Use of force.** Level 1 was the most common force level for eight of the ten most frequently recorded reasons. When officers gave “Reported as Armed” as the reason, 82.1% of uses were classified as Level 2. [Force levels by reason](tables/01_force_levels_by_reason.csv)
-2. **Reported crime.** Berkeley recorded 4,509 cases in the first half of 2026, down 2.9% from 4,646 in the same months of 2025. Over that period, misdemeanor theft under $950 rose from 899 to 991 cases. [Monthly counts](tables/02_crime_monthly_comparison.csv) · [Changes by offense](tables/02_crime_incident_type_changes.csv)
-3. **Traffic-stop searches.** Among people stopped in vehicles, officers documented a person search for 4.89% of those perceived as Black/African American, 2.02% of those perceived as Hispanic/Latine(x), and 1.65% of those perceived as White. [Search counts and rates](tables/03_stop_search_rates.csv)
-4. **Weekly calls and stops.** Across 123 weeks, most call types showed little association with call-related stop counts. For 95 of 104 call types, the Spearman correlation was between −0.20 and +0.20. [Weekly correlations by call type](tables/04_weekly_911_call_type_stop_correlations.csv)
-5. **Welfare checks.** A psychiatric hold was recorded in 66.5% of welfare-check records with a disability label and 21.7% of records with the field blank. A blank field leaves disability status unknown. [Welfare-check outcomes](tables/05_disability_outcomes.csv)
-6. **Geographic alignment.** Across nine Berkeley ZIP codes, areas with more community calls generally had more officer-initiated incidents (Spearman correlation 0.983). ZIP 94703 accounted for 1.50 times as large a share of officer-initiated incidents as of community calls. [Activity by ZIP code](tables/06_major_zip_activity.csv)
+1. **Use of force:** Level 1 was the most common force level for eight of the ten most frequently recorded reasons. When officers gave “Reported as Armed” as the reason, 82.1% of uses were classified as Level 2. [Force levels by reason](tables/01_force_levels_by_reason.csv)
+2. **Reported crime:** Berkeley recorded 4,509 cases in the first half of 2026, down 2.9% from 4,646 in the same months of 2025. Over that period, misdemeanor theft under $950 rose from 899 to 991 cases. [Monthly counts](tables/02_crime_monthly_comparison.csv) · [Changes by offense](tables/02_crime_incident_type_changes.csv)
+3. **Traffic-stop searches:** Among people stopped in vehicles, officers documented a person search for 4.89% of those perceived as Black/African American, 2.02% of those perceived as Hispanic/Latine(x), and 1.65% of those perceived as White. [Search counts and rates](tables/03_stop_search_rates.csv)
+4. **Weekly calls and stops:** Across 123 weeks, most call types showed little association with call-related stop counts. For 95 of 104 call types, the Spearman correlation was between −0.20 and +0.20. [Weekly correlations by call type](tables/04_weekly_911_call_type_stop_correlations.csv)
+5. **Welfare checks:** A psychiatric hold was recorded in 66.5% of welfare-check records with a disability label and 21.7% of records with the field blank. A blank field leaves disability status unknown. [Welfare-check outcomes](tables/05_disability_outcomes.csv)
+6. **Geographic alignment:** Across nine Berkeley ZIP codes, areas with more community calls generally had more officer-initiated incidents (Spearman correlation 0.983). ZIP 94703 accounted for 1.50 times as large a share of officer-initiated incidents as of community calls. [Activity by ZIP code](tables/06_major_zip_activity.csv)
 
 ## Data
 
@@ -46,7 +46,7 @@ final-project-3-team-13/
 ├── README.md
 ├── notebooks/
 │   ├── Main_Report.ipynb                            # Findings from all six analyses
-│   ├── Author_Contributions_and_Reflections.ipynb   # Team reflections placeholder
+│   ├── Author_Contributions_and_Reflections.ipynb
 │   ├── 01_race_and_use_of_force.ipynb
 │   ├── 02_crime_decrease.ipynb
 │   ├── 03_stop_search_disparities.ipynb
