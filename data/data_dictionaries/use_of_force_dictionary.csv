@@ -1,0 +1,19 @@
+Variable Name,Data Type,Non-Null Count,Missing Count,Unique Values,Description,Values / Labels / Codes
+Incident Number,int64,9936,0,1969,Identifier for the incident in the use-of-force export,Observed range is 1254 to 4478. IDs can repeat across rows.
+Subject_Incident Number,float64,9887,49,1917,Identifier recorded for a subject on an incident row,Observed range is 19.0 to 3074.0. The same value can appear under different Incident Number values. Blank = missing.
+Sex,str,9886,50,4,Sex label recorded for the subject,"Male, Female, Unknown, Non-Binary. Labels are listed as recorded, including any unknown or placeholder labels. Blank = missing."
+Race,str,9886,50,9,Race or ethnicity label recorded for the subject,"White, Black, Hispanic, Asian, Other, Unknown, Bi-Racial, Native American, Indian. Labels are listed as recorded, including any unknown or placeholder labels. Blank = missing."
+Subject Role,str,9828,108,7,Role recorded for the subject in the incident,"Arrested, Suspect, Involved Party, Reporting Party, Other Party, Refused to Identify Self, Witness. Blank = missing."
+Subject Age,float64,9630,306,81,Age in years recorded for the subject,Observed range is 2 to 118 years. The column reads as float64 because it contains blanks. Blank = missing.
+Block Address,str,9706,230,886,Block-level address or intersection recorded for the incident,Address text as recorded. Example: 900 Block of 56th. Blank = missing.
+City,str,9725,211,21,City recorded for the incident,"Oakland, Berkeley, Dublin, Pleasanton, San Leandro, Hayward, Dixon, Suisun City, Alameda, Albany, San Francisco, Emeryville, Richmond, San Pablo, Antioch, Stockton, Madison, Elk Grove, Baltimore, Pinole, Orinda. Blank = missing."
+Use of Force Number,int64,9936,0,7575,Identifier for an individual use of force in the export,Observed range is 692 to 8650. IDs can repeat across rows.
+Officer_Incident Number,int64,9936,0,5216,Identifier for the officer entry associated with an incident,Observed range is 1866 to 10528. IDs can repeat across rows.
+Officer Role,str,9923,13,8,Role recorded for the officer in the incident,"Primary Officer, Cover Officer, Trainee, FTO, Supervisor, Booking Officer, Witness Officer, Watch Commander. Blank = missing."
+Use of Force Level,str,9936,0,5,Level assigned to the recorded use of force,"Observed labels are Level 1, Level 2, Level 3, Level 4, and Not Appl. The four numbered labels have trailing spaces in the CSV."
+Use of Force Type,str,9936,0,41,Specific action or tactic recorded for the use of force,"Labels typically combine the force level with an action, such as Level 1 Grab or Level 2 Handgun Pointed. Not Applicable also appears."
+OccurredDate,str,9936,0,1275,Recorded date the incident occurred,YYYY-MM-DD. Observed dates span 2021-01-02 to 2026-11-27.
+Subject Arrested,str,9936,0,2,Whether the subject was recorded as arrested,"Yes, No"
+Use of Force Reason,str,9935,1,18,Reason recorded for the use of force,"Block Search, Reported as Armed, Fleeing, Effect an Arrest, 5150 Detention, Clearing a Vehicle, brandishing a weapon, Assault on Citizen, Resisting Arrest, Combative, Assault on Officer, Perceived as Armed, Resisting Jail Transfer, Clearing a Structure, Forced DUI Blood Draw, Resisting DNA Buccal Swab, Clearing Outdoor Area, Damaging Property. Blank = missing."
+Subject Altered State,str,9927,9,9,Altered-state label recorded for the subject,"None detected, Alcohol, Unknown Drugs, Mentally unstable, Unknown, Alchohol, Alchohol and unknown drugs, Not Applicable, Alcohol and unknown drugs. Labels are listed as recorded, including any unknown or placeholder labels. Blank = missing."
+NonBerkeley Address,bool,9936,0,2,Whether the address was flagged as outside Berkeley,"True = flagged as non-Berkeley, False = flag unset. True also occurs when City is blank."
