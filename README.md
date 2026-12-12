@@ -4,7 +4,9 @@
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/UCB-stat159-f26/final-project-3-team-13/main)
 
-[Main report](notebooks/Main_Report.ipynb) · [Author contributions and reflections](notebooks/Author_Contributions_and_Reflections.ipynb)
+[Live MyST site](https://ucb-stat159-f26.github.io/final-project-3-team-13/)
+
+[Main report notebook](notebooks/Main_Report.ipynb) · [Author contributions and reflections](notebooks/Author_Contributions_and_Reflections.ipynb)
 
 ## Overview
 
@@ -30,22 +32,34 @@ A citywide crime count can show whether reported cases rose or fell. Understandi
 
 ## Data
 
-The four CSV exports used by the notebooks are included in the repository. Each analysis notebook documents its date range and which records it includes. [Berkeley Police Transparency Hub](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/search)
+The four Berkeley Police Department CSV exports are in `data/`. Their data dictionaries list the source columns, describe what they record, and summarize observed values and missingness. Each analysis notebook documents its date range, eligibility rules, and data cleaning. [Berkeley Police Transparency Hub](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/search)
 
-| Dataset | Local file |
-| --- | --- |
-| Use of force | [use_of_force.csv](data/use_of_force.csv) |
-| Reported crime | [crime.csv](data/crime.csv) |
-| Police stops | [stop_data.csv](data/stop_data.csv) |
-| Calls for service | [calls_for_service.csv](data/calls_for_service.csv) |
+| Dataset | Source CSV | Data dictionary |
+| --- | --- | --- |
+| Use of force | [use_of_force.csv](data/use_of_force.csv) | [use_of_force_dictionary.csv](data/data_dictionaries/use_of_force_dictionary.csv) |
+| Reported crime | [crime.csv](data/crime.csv) | [crime_dictionary.csv](data/data_dictionaries/crime_dictionary.csv) |
+| Police stops | [stop_data.csv](data/stop_data.csv) | [stop_data_dictionary.csv](data/data_dictionaries/stop_data_dictionary.csv) |
+| Calls for service | [calls_for_service.csv](data/calls_for_service.csv) | [calls_for_service_dictionary.csv](data/data_dictionaries/calls_for_service_dictionary.csv) |
 
 ## Repository structure
 
 ```text
 final-project-3-team-13/
 ├── README.md
+├── .github/workflows/
+│   └── deploy.yml                                 # Publishes the MyST site to GitHub Pages
+├── data/
+│   ├── calls_for_service.csv
+│   ├── crime.csv
+│   ├── stop_data.csv
+│   ├── use_of_force.csv
+│   └── data_dictionaries/                         # One data dictionary per source CSV
+│       ├── calls_for_service_dictionary.csv
+│       ├── crime_dictionary.csv
+│       ├── stop_data_dictionary.csv
+│       └── use_of_force_dictionary.csv
 ├── notebooks/
-│   ├── Main_Report.ipynb                            # Findings from all six analyses
+│   ├── Main_Report.ipynb                           # Report and synthesis across analyses
 │   ├── Author_Contributions_and_Reflections.ipynb
 │   ├── 01_race_and_use_of_force.ipynb
 │   ├── 02_crime_decrease.ipynb
@@ -53,12 +67,20 @@ final-project-3-team-13/
 │   ├── 04_weekly_calls_and_stops.ipynb
 │   ├── 05_welfare_check_disparities.ipynb
 │   └── 06_police_patrol_alignment.ipynb
-├── data/             # Four source CSVs
-├── src/              # Cleaning, estimation, and plotting functions for each analysis
-├── tests/            # One Python unit test module per analysis
-├── tables/           # Result tables in CSV format, numbered by analysis
-├── figures/          # Plots in PNG format, numbered by analysis
-├── environment.yml   # Conda environment and Python dependencies
+├── src/              # Cleaning, estimation, and plotting modules by analysis
+│   ├── _01_race_and_use_of_force/
+│   ├── _02_crime_decrease/
+│   ├── _03_stop_search_disparities/
+│   ├── _04_weekly_calls_and_stops/
+│   ├── _05_welfare_check_disparities/
+│   └── _06_police_patrol_alignment/
+├── tests/            # Six unittest modules, one per analysis
+├── tables/           # Generated result tables (CSV)
+├── figures/          # Generated figures (PNG)
+├── Makefile          # Environment setup, tests, notebook execution, and site build
+├── environment.yml   # Conda environment and dependencies
+├── myst.yml          # MyST site configuration and navigation
+├── ai-documentation.txt
 ├── instructions.md   # Course project specification
 ├── .gitignore        # Files excluded from version control
 └── LICENSE           # MIT license
@@ -66,34 +88,47 @@ final-project-3-team-13/
 
 ## Setup
 
-To work in a browser, open the Binder badge at the top of this page. To run the project locally, clone the repository and create the Conda environment.
+To work in a browser, open the Binder badge at the top of this page. If JupyterLab prompts for a kernel, select the Python 3 kernel available in Binder.
+
+To run the project locally, use a shell with Git, Conda, and `make` available. Clone the repository, then run `make env` from its root.
 
 ```sh
 git clone https://github.com/UCB-stat159-f26/final-project-3-team-13.git
 cd final-project-3-team-13
-conda env create -f environment.yml
-conda activate finalproject-team13
+make env
 ```
 
-If you already have the environment, update it with `conda env update -f environment.yml`.
+`make env` creates or updates the `finalproject-team13` Conda environment and registers the Jupyter kernel used by the Makefile.
 
 ## Running the analysis
 
-From the repository root with the environment active, run `jupyter lab`. Open any numbered analysis notebook and choose **Run → Run All Cells** to regenerate its tables and figures.
-
-To execute all six analyses in one command and save the executed notebooks in place, run:
+From the repository root, run the test suite and all notebooks with `make all`. The analyses write results to `tables/` and `figures/` and save notebook outputs in place. To rerun one analysis, use its target, for example `make analysis-03`. To work interactively, activate the environment and run JupyterLab.
 
 ```sh
-jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=python3 "notebooks/0*.ipynb"
+conda activate finalproject-team13
+jupyter lab
 ```
 
 ## Testing
 
-Run the Python unit tests from the repository root with the Conda environment active.
+Run just the unit tests from the repository root with `make test`.
+
+## Building and previewing the website
+
+After `make env`, run `make site` from the repository root. It runs the tests and notebooks, then renders the static MyST site into `_build/html/`. Use `make clean` first to clear a previous site build.
 
 ```sh
-python -m unittest discover -s tests
+make site
+conda run --no-capture-output -n finalproject-team13 myst start
 ```
+
+Open the local URL printed by MyST to preview the report. When you only need to render the saved outputs, run `conda run -n finalproject-team13 myst build --html`. The Main Report uses saved figures and prose, so review its written findings after any changes to the analysis results.
+
+## Publishing to GitHub Pages
+
+Run `make site`, review the changes, and commit the updated notebooks, figures, tables, and any source edits. Push your branch and merge it into `main`. The **Publish MyST site** workflow runs on pushes to `main` and builds the site from the committed outputs. GitHub Pages uses **GitHub Actions** as its source under **Settings → Pages**.
+
+After the workflow succeeds for your commit, open the live site and check the Main Report, its figures, and the analysis pages. You can also manually run **Publish MyST site** on `main` from the Actions tab to redeploy the current commit. [GitHub Actions runs](https://github.com/UCB-stat159-f26/final-project-3-team-13/actions/workflows/deploy.yml) · [Live MyST report](https://ucb-stat159-f26.github.io/final-project-3-team-13/)
 
 ## Team
 
@@ -101,4 +136,4 @@ Jackie Dai, Jennifer Huang, and Diego Vanegas. The overview lists the analyst fo
 
 ## License
 
-This project uses the [MIT License](LICENSE).
+The project code is available under the [MIT License](https://github.com/UCB-stat159-f26/final-project-3-team-13/blob/main/LICENSE).
