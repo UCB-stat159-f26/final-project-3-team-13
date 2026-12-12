@@ -1,0 +1,59 @@
+Variable Name,Data Type,Non-Null Count,Missing Count,Unique Values,Description,Values / Labels / Codes
+LEA_Record_ID,str,10931,0,10650,Agency record ID for the stop; may repeat for multiple people,Text ID (i.e. B00000000024); not a unique row ID
+PersonNum,int64,10931,0,9,Person number recorded within the stop,Observed range: 1 to 9
+StopDate,str,10931,0,875,Stop date reported,MM/DD/YYYY. Observed date range is 2024-01-01 to 2026-05-26
+StopTime,str,10931,0,1373,Stop time reported,HH:MM (24-hour clock); time zone not specified in the supplied file
+StopDuration,int64,10931,0,100,Duration of the stop recorded,Observed range: 1 to 1139; unit not specified in the supplied file
+CallForService,str,10931,0,2,Whether the stop was related to a call for service,"Y = Yes, N = No. Observed values: Y, N. Blank = missing"
+WelfareWellnessCheck,str,10931,0,2,Whether the stop involved a welfare or wellness check,"Y = Yes, N = No. Observed values: N, Y. Blank = missing"
+InfoBasedStop,str,10931,0,2,Whether the stop was recorded as information-based,"Y = Yes, N = No; detailed definition not supplied"
+TypeOfStopDesc,str,10931,0,3,Type of stop recorded,"Vehicular Stop, Pedestrian Stop, Bicycle Stop"
+LocationType,str,10931,0,5,Format used to record the stop location,"LatLonPt = latitude/longitude point, BlkNumber = block number, Intersection = intersection, HighwayAndExit = highway and exit, Other = other location"
+Latitude,float64,10844,87,102,Latitude of the stop recorded,Observed range: 37.351 to 38.006
+Longitude,float64,10844,87,107,Longitude of the stop recorded,Observed range: -122.407 to -121.855
+BlockNumber,float64,47,10884,24,Street block number recorded,Observed range: 800.0 to 28000.0
+StreetName,str,47,10884,45,Street name recorded,Street name as recorded
+CrossStreet1,str,15,10916,15,First cross street of the intersection recorded,Street name as recorded
+CrossStreet2,str,15,10916,15,Second cross street of the intersection recorded,Street name as recorded
+Highway,str,24,10907,4,Highway name or number recorded,Highway name or number as recorded (i.e. I880 W)
+ClosestExit,str,24,10907,4,Closest highway exit recorded,Exit name as recorded (i.e. A st)
+OtherLocationDesc,str,1,10930,1,Other description of the stop location,Free-text location description
+City,str,10931,0,18,City of the stop recorded,"BERKELEY, ALBANY, OAKLAND, EMERYVILLE, UNION CITY, VALLEJO, ALAMEDA, MARTINEZ, SAN LORENZO, HAYWARD, ANTIOCH, RICHMOND, EL CERRITO, ANTELOPE, SOUTH SAN FRANCISCO, TURLOCK, CASTRO VALLEY, SAN JOSE"
+IsK12School,str,1,10930,1,Whether the stop location was recorded as a K-12 school,"Y = Yes, N = No. Observed values: Y. Blank = missing"
+SchoolName,str,1,10930,1,School name recorded,Berkeley High
+StopForAStudent,str,1,10930,1,Whether the stopped person was recorded as a student,"Y = Yes, N = No. Observed values: Y. Blank = missing"
+RacePerceivedPriorToStop,str,10931,0,2,Whether race or ethnicity was perceived before the stop,"Y = Yes, N = No. Observed values: N, Y. Blank = missing"
+PerceivedEthnicity,str,10931,0,8,Race or ethnicity of the person as perceived by the officer,"Hispanic/Latine(x), Black/African American, Asian, Middle Eastern or South Asian, White, Pacific Islander, Multiracial, Native American"
+PerceivedGender,str,10924,7,4,Gender of the person as perceived by the officer,"Cisgender man/boy, Cisgender woman/girl, Transgender man/boy, Transgender woman/girl"
+PerceivedNonbinaryPerson,float64,192,10739,1,Code recorded for perceived nonbinary identity,Observed code: 5.0; code definition not supplied. Blank = missing
+PerceivedSexualOrientation,str,10931,0,2,Sexual orientation of the person as perceived by the officer,"Straight/Heterosexual, LGB+"
+PerceivedAge,int64,10931,0,86,Age of the person as perceived by the officer,Age in years. Observed range: 2 to 100
+PerceivedLimitedEnglish,str,10931,0,2,Whether the officer perceived limited English fluency,"Y = Yes, N = No. Observed values: N, Y. Blank = missing"
+PerceivedDisability,str,10931,0,8,Disability of the person as perceived by the officer,"None, Mental health condition, Other disability, Speech impairment or limited use of language, Intellectual or developmental disability including dementia, Multiple Disabilities, Deafness or difficulty hearing, Blind or limited vision"
+PerceivedPersonUnhoused,str,10931,0,2,Whether the officer perceived the person as unhoused,"Y = Yes, N = No. Observed values: N, Y. Blank = missing"
+PassengerInAVehicle,str,10931,0,2,Whether the person was recorded as a passenger in a vehicle,"Y = Yes, N = No. Observed values: N, Y. Blank = missing"
+PersonInsideAResidence,str,10931,0,2,Whether the person was recorded as inside a residence,"Y = Yes, N = No. Observed values: N, Y. Blank = missing"
+CityOfResidence,str,10930,1,274,City of residence recorded for the person,City name as recorded
+TrafficViolationType,str,7394,3537,3,Type of traffic violation recorded,"Moving violation, Equipment violation, Non-moving violation including registration"
+TrafficViolation,float64,0,10931,0,Traffic violation field in the source export,All values missing in this export; no observed codes
+BasisOfSuspicion,str,2503,8428,51,Reported basis for suspicion,Text labels; multiple responses may be separated by |. Example: Matched suspect description| Witness or victim identified stopped person as a suspect of a crime. Some labels also contain | within their text. Blank = missing
+SuspectedViolation,float64,0,10931,0,Suspected violation field in the source export,All values missing in this export; no observed codes
+ProbableCause,str,343,10588,23,Reported basis for probable cause,Text labels; multiple responses may be separated by commas. Example: Officer witnessed commission of a crime. Blank = missing
+ProbableCauseViolation,float64,0,10931,0,Probable cause violation field in the source export,All values missing in this export; no observed codes
+NonForceActionsTaken,str,10931,0,313,Non-force actions recorded during the stop,Text labels; multiple responses may be separated by |. Example: Field sobriety test conducted. Some labels also contain | within their text. Blank = missing; literal None is a recorded response
+ConsentToSearchPerson,str,974,9957,2,Whether consent to search the person was recorded,"Y = Yes, N = No. Observed values: Y, N. Blank = missing"
+ConsentToSearchProperty,str,533,10398,2,Whether consent to search property was recorded,"Y = Yes, N = No. Observed values: Y, N. Blank = missing"
+BasisForSearch,str,1270,9661,100,Reported basis for a search,Text labels; multiple responses may be separated by |. Example: Officer safety/safety of others| Suspected weapons. Some labels also contain | within their text. Blank = missing
+ConsentForSearchKey,float64,109,10822,3,Consent-for-search code recorded,"Observed codes: 1.0, 2.0, 3.0; code definitions not supplied. Blank = missing"
+BasisForPropertySeizure,str,289,10642,11,Reported basis for seizing property,Text labels; multiple responses may be separated by |. Example: Contraband. Some labels also contain | within their text. Blank = missing
+PropertySeized,str,289,10642,55,Types of property recorded as seized,Text labels; multiple responses may be separated by |. Example: Drugs/narcotics. Some labels also contain | within their text. Blank = missing
+WeaponsFound,str,10931,0,2,Whether weapons were recorded as found,"No, Yes"
+ForceActionsTaken,str,10931,0,29,Force actions recorded during the stop,Text labels; multiple responses may be separated by |. Example: None. Some labels also contain | within their text. Blank = missing; literal None is a recorded response
+ContrabandOrEvidence,str,10931,0,71,Types of contraband or evidence recorded,Text labels; multiple responses may be separated by |. Example: None. Some labels also contain | within their text. Blank = missing; literal None is a recorded response
+ResultOfStop,str,10931,0,39,Result or results of the stop recorded,Text labels; multiple responses may be separated by |. Example: Written warning. Some labels also contain | within their text. Blank = missing
+VerbalWarningOffense,str,3988,6943,480,Offense recorded for a verbal warning,Law code and description (i.e. PC 647(F) DISORD CONDUCT:ALCOHOL (M)); multiple offenses may be separated by | or commas. Blank = missing
+WrittenWarningOffense,str,76,10855,45,Offense recorded for a written warning,Law code and description (i.e. VC 22350 UNSAFE SPEED:PREVAIL COND (I)); multiple offenses may be separated by | or commas. Blank = missing
+CitationForInfractionOffense,str,3695,7236,484,Offense recorded for an infraction citation,Law code and description (i.e. VC 22450(A) FAIL STOP VEH:XWALK/ETC (I)); multiple offenses may be separated by | or commas. Blank = missing
+InfieldCiteRelOffense,str,426,10505,89,Offense recorded for an in-field citation and release,Law code and description (i.e. VC 14601.2(A) DRIV:SUSP/ETC LIC:DUI:VIO (M)); multiple offenses may be separated by | or commas. Blank = missing
+CustodialArrestNoWarrantOffense,str,1410,9521,574,Offense recorded for a custodial arrest without a warrant,Law code and description (i.e. PC 459 BURGLARY (F)); multiple offenses may be separated by | or commas. Blank = missing
+Unnamed: 57,float64,0,10931,0,Empty trailing column in the source CSV; name assigned by pandas,All values missing; empty source header

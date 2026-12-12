@@ -1,0 +1,11 @@
+Variable Name,Data Type,Non-Null Count,Missing Count,Unique Values,Description,Values / Labels / Codes
+Case_Number,str,146882,0,107305,Police case identifier recorded for the incident,Text ID in YYYY-NNNNNNN form. Example: 2025-00021341. A case number can repeat across rows with different statutes.
+Occurred_Datetime,str,146881,1,96592,Recorded date and time the incident occurred,YYYY/MM/DD HH:MM:SS+00 (UTC). Observed dates span 2016-01-01 to 2026-07-25. Blank = missing.
+Incident_Type,str,146882,0,40,Incident category recorded for the case entry,"Text categories such as Theft Misdemeanor (Under $950), Burglary Auto, Disturbance, and Vehicle Stolen."
+Statute,str,146882,0,1245,Statute code recorded for the case entry,Text codes such as PC 602(I) and PC 484 (A). Some entries have no code prefix.
+Statute_Description,str,146882,0,1169,Description recorded for the statute,"Text descriptions as recorded, such as Petty Theft and Burglary. Capitalization and wording vary."
+Statute_Type,str,146882,0,14,Legal code or jurisdiction category recorded for the statute,"Penal Code, Vehicle Code, Berkeley Municipal Code, Health and Safety, Welfare and Institution, United States, Business and Professional, None, Fish and Game, California Civil Code, Code of Civil Procedure, Harbors and Navigations Code, Education Code, Military and Vetrans Code. Labels are listed as recorded, including any unknown or placeholder labels."
+Block_Address,str,142727,4155,4865,Block-level address or intersection recorded for the incident,Address text as recorded. Example: 2100 CENTER ST. Blank = missing.
+City,str,146882,0,1,City label recorded for the incident,BERKELEY is the only value in this export.
+ZIP_Code,int64,146882,0,15,ZIP code recorded for the incident,"Observed ZIP codes are 94608, 94609, 94612, 94618, 94701, 94702, 94703, 94704, 94705, 94706, 94707, 94708, 94709, 94710, 94720."
+ObjectId,int64,146882,0,146882,Row identifier assigned in the export,Observed range is 1 to 146882. Unique within this export.

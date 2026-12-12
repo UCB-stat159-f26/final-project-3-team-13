@@ -1,0 +1,13 @@
+Variable Name,Data Type,Non-Null Count,Missing Count,Unique Values,Description,Values / Labels / Codes
+Incident_Number,str,351184,0,351184,Incident identifier for the call for service,Text ID in YYYY-NNNNNNN form. Example: 2026-00042571. Unique within this export.
+CreateDatetime,str,351122,62,350513,Date and time the call record was created,YYYY/MM/DD HH:MM:SS+00 (UTC). Observed dates span 2021-01-01 to 2026-09-25. Blank = missing.
+Call_Type,str,351184,0,137,Call type recorded for the incident,"Labels often contain a call code and description, such as CFS 415 - Disturbance. Some entries are code-only, such as A4TECH."
+Source,str,351147,37,12,How the call for service originated,"Telephone, 911 Call, Officer Initiated, OnLine, On View, Traffic Stop, Alarm, Voice over Internet Protocol, Cellular, CHP Transfer, Other, CHP. Blank = missing."
+Progress,str,351146,38,5,Progress or status label recorded for the call,"In Progress, Cold Report, Just Prior, Not Resisting, Resisting. Blank = missing."
+Priority,str,351184,0,10,Dispatch priority label recorded for the call,"Observed labels are Level 0, Level 1, Level 1F, Level 2, Level 3, Level 4, Level 5, Level 6, Level 9, and ""Level "" (no number, trailing space)."
+Dispositions,str,350933,251,364,Outcome labels recorded for the call,A cell may contain multiple comma-separated labels. Examples include MDT Narrative Only and Primary Case (Case or Cold Theft). Unique Values counts entire cells. Blank = missing.
+Block_Address,str,351184,0,5878,Block-level address or intersection recorded for the call,Address text as recorded. Examples include 2600 DURANT AVE and MCKINLEY AVE  &  BANCROFT WAY.
+City,str,351184,0,1,City label recorded for the call,BERKELEY is the only value in this export. Some rows also contain a NonBerkeley_Address.
+ZIP_Code,float64,350100,1084,14,ZIP code recorded for the call,"Observed ZIP codes are 94568, 94608, 94609, 94618, 94702, 94703, 94704, 94705, 94706, 94707, 94708, 94709, 94710, 94720. The CSV column reads as float64 because it contains blanks. Blank = missing."
+NonBerkeley_Address,str,2076,349108,844,Address recorded in the separate field for locations outside Berkeley,"Address or intersection text as recorded. Example: SOLANO AVE / PERALTA AVE, ALBANY. Blank = missing."
+ObjectId,int64,351184,0,351184,Row identifier assigned in the export,Observed range is 1 to 351184. Unique within this export.
