@@ -115,8 +115,108 @@ git log -1 --oneline
 
 There is no need to reset or restage the files solely because the pager displayed repeated lines.
 
-
 Conversation 5
+
+User: Jennifer Huang
+AI tool: OpenAI ChatGPT
+Model: 6.2 Sol Medium
+
+User prompt:
+
+If i rename these tests, will i have to change anything in my function or notebook code? I wanted to order them 01-06 to follow the structure of everything else if possible.
+
+AI response:
+
+Yes. Rename them test_01_… .py through test_06_… .py, keeping test_ at the front. Your [Makefile (line 44)](/Users/jenhuang/School/Stat159/final-project-3-team-13/Makefile:44) uses unittest discover, which finds test*.py. The notebook code, functions in src/, and Makefile can stay as they are. Update any commands or docs that refer to a test by its old filename.
+
+From the repo root in JupyterHub:
+git mv tests/test_race_and_use_of_force.py tests/test_01_race_and_use_of_force.py
+git mv tests/test_crime_decrease.py tests/test_02_crime_decrease.py
+git mv tests/test_stop_search_disparities.py tests/test_03_stop_search_disparities.py
+git mv tests/test_weekly_calls_and_stops.py tests/test_04_weekly_calls_and_stops.py
+git mv tests/test_welfare_check_disparities.py tests/test_05_welfare_check_disparities.py
+git mv tests/test_police_patrol_alignment.py tests/test_06_police_patrol_alignment.py
+make test
+git mv stages the renames. If the suite is otherwise unchanged, make test should still discover 34 tests.
+
+Conversation 6
+
+User: Jennifer Huang
+AI tool: OpenAI ChatGPT
+Model: 6.2 Sol Medium
+
+User prompt:
+
+What is an example of a blank MyST template I can use for a standard project with myst.yml defined? I would like to include the title, table of contents, and a few jupyter notebooks as files.
+
+AI response:
+
+MyST’s book-theme gives an overall website setup with the following: a report as the landing page, and a sidebar that groups supporting notebooks. For a fresh repo with example files already in place, start from the official MyST quickstart repo.
+
+The reusable part is this myst.yml at the repo root. Replace the title and file paths for each new project.
+
+```
+version: 1
+
+project:
+  title: New Project Title
+  toc:
+    - file: notebooks/main_report.ipynb
+      title: Main report
+    - title: Supporting analyses
+      children:
+        - file: notebooks/01_exploration.ipynb
+        - file: notebooks/02_analysis.ipynb
+    - file: about.md
+      title: About the project
+
+site:
+  template: book-theme
+```
+
+The first entry is your landing page. If the next project’s report is plain prose, you can use index.md in that first slot. The sidebar can mix Markdown pages and Jupyter notebooks. MyST table of contents
+
+I’d keep the site layout as your template and add pieces as each project needs them:
+- Computational project: Use environment.yml for dependencies and a Makefile if you want one command to regenerate figures or tables before building the site.
+- Preview and build: Run myst start for a live preview or myst build --html for a static site. MyST quickstart · Static site builds
+- GitHub Pages: Run myst init --gh-pages in the new repo when you’re ready to set up publishing. Add Binder if readers need to run the notebooks interactively. GitHub Pages deployment · Binder setup
+
+Conversation 7
+
+User: Jennifer Huang
+AI tool: OpenAI ChatGPT
+Model: 6.2 Sol Medium
+
+User prompt:
+
+Assuming I have a myst site to publish, is there a way I can set up an automated way for the site to update as new commits are pushed to main? I have my entire repository set up, I'd just like a way to automate the publishing.
+
+AI response:
+
+Yes. GitHub Actions can rebuild and publish your MyST site every time a commit lands on main, including when a pull request is merged. JupyterHub can be closed while GitHub does the build. MyST GitHub Pages guide
+1. From the repo root, run myst init --gh-pages and choose main as the deployment branch. This creates a workflow in .github/workflows/.
+2. On GitHub, go to Settings → Pages and choose GitHub Actions as the publishing source.
+3. Commit the workflow and merge it into main. Check the Actions tab for the deployment.
+
+Conversation 7
+
+User: Jennifer Huang
+AI tool: OpenAI ChatGPT
+Model: 6.2 Sol Medium
+
+User prompt:
+
+I created this stop_data_dictionary.csv for the stop_data.csv dataset. I have three other datasets I'd also like data dictionaries for, can you help me set up the templates for their structures? I will fill in the actual rows myself later, but I'd like the row and column names to be set up so I can gather my information correctly and information efficiently.
+
+AI Response:
+
+Created three CSV data dictionary templates, alongside the stop data dictionary that already existed.
+- [Calls for service dictionary](/Users/jenhuang/School/Stat159/calls_for_service_dictionary.csv) — 12 fields
+- [Crime dictionary](/Users/jenhuang/School/Stat159/crime_dictionary.csv) — 10 fields
+- [Use of force dictionary](/Users/jenhuang/School/Stat159//use_of_force_dictionary.csv) — 18 fields
+Each CSV follows the template’s seven-column format and preserves the source column order.
+
+Conversation 8
 
 User: Jackie Dai
 AI tool: OpenAI ChatGPT
@@ -124,10 +224,10 @@ Model: 6.2 Medium
 
 User prompt:
 
-According to the project spec: https://stat159.berkeley.edu/fall-2026/hws/proj03/proj03.html, use the contents of this repository to write the README.md. Here are example READMEs, use the same structure.
+According to the project spec: https://stat159.berkeley.edu/fall-2026/hws/proj03/proj03.html, how should I approach writing the README.md? What are the key things I should include, can you provide a basic template that I can fill in with my own actual information?
 
 AI response:
 
-Reformatted [README.md](./README.md) to match the examples. It opens with the Binder badge and report links, then pairs each research question with its notebook, dataset, and analyst. The six key findings link directly to their result tables.
+Created a template [README.md](./README.md) to match the project requirements. It opens with the Binder badge and report links, then pairs each research question with its notebook, dataset, and analyst. The six key findings link directly to their result tables.
 
 The README also includes an annotated repository tree and separate sections for setup, running the analyses, testing, team members, and licensing. All 20 local links were verified.
